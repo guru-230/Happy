@@ -159,7 +159,6 @@
     ]
   ],
   "sources_log": [
-    "Starter Corpus: 10 docs + 3 Q&A pairs loaded.",
     "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Desktop Automation and File Management'.",
     "arXiv: fetched 3 research abstracts for 'Desktop Automation and File Management'.",
     "StackOverflow: fetched 3 tech discussions for 'Desktop Automation and File Management'.",

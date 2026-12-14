@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 4.95,
-  "perplexity": 141.17,
-  "loss_drop_percent": 8.2,
-  "smartness_score": 37.6,
+  "val_loss": 3.9279,
+  "perplexity": 50.8,
+  "loss_drop_percent": 0.0,
+  "smartness_score": 36.7,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "data varkeb-cassroom'tace/pro"
+  "sample_neural_output": "toa-githubs/dentifying.posithub/m"
 }
