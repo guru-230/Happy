@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 3.2926,
-  "perplexity": 26.91,
+  "val_loss": 2.8845,
+  "perplexity": 17.9,
   "loss_drop_percent": 0.0,
-  "smartness_score": 38.8,
+  "smartness_score": 40.5,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "neration, cory policies.positor more St-proups)\""
+  "sample_neural_output": "The check ID a stver the yobithu a dis"
 }
