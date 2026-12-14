@@ -1,0 +1,13 @@
+{
+  "vocab_size": 512,
+  "context_len": 64,
+  "d_model": 64,
+  "n_heads": 4,
+  "n_layers": 3,
+  "d_ff": 144,
+  "ai_mode": "autonomous",
+  "model_name": "GenesisAI-CloudPro",
+  "backend": "auto",
+  "seed": 42,
+  "saved_backend": "numpy"
+}
