@@ -1,0 +1,57 @@
+name: GenesisAI 24x7 Automated Cloud Trainer
+
+on:
+  schedule:
+    # Runs automatically every 6 hours, 24/7 on GitHub's free cloud servers!
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      topics:
+        description: 'Comma-separated topics to harvest & train on'
+        required: false
+        default: 'Artificial intelligence,India,Cybersecurity,Python,Science'
+      pretrain_steps:
+        description: 'Pre-training steps per run'
+        required: false
+        default: '80'
+      sft_steps:
+        description: 'Fine-tuning steps per run'
+        required: false
+        default: '50'
+
+permissions:
+  contents: write
+
+jobs:
+  train-cloud-ai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install --no-cache-dir numpy requests beautifulsoup4 matplotlib
+
+      - name: Run Automated Cloud Training Cycle (Resumes Checkpoint)
+        run: |
+          python3 cloud_trainer/cloud_train_loop.py \
+            --out cloud_model \
+            --preset starter \
+            --topics "${{ github.event.inputs.topics || 'Artificial intelligence,India,Cybersecurity,Python,Science' }}" \
+            --pretrain-steps "${{ github.event.inputs.pretrain_steps || '80' }}" \
+            --sft-steps "${{ github.event.inputs.sft_steps || '50' }}" \
+            --cycles 2
+
+      - name: Save Smarter AI Model Back to Cloud Repo
+        run: |
+          git config user.name "GenesisAI-CloudBot"
+          git config user.email "bot@genesisai.local"
+          git add cloud_model genesis_cloud_model.zip
+          git diff --staged --quiet || git commit -m "Auto-train: updated smarter GenesisAI cloud checkpoint"
+          git push
