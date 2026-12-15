@@ -38,7 +38,58 @@
     "What is the capital of France? The capital of France is Paris.",
     "Generate a list of ten items a person might need for a camping trip 1. Tent 2. Sleeping bags 3. Flashlight 4. Matches/lighter 5. Insect repellent 6. Extra clothes 7. First aid kit 8. Camp stove 9. Cooking utensils 10. Biodegradable soaps/shampoos",
     "Discuss the causes of the Great Depression The Great Depression was a severe global economic downturn that lasted from 1929 to 1939. It was caused by several factors, including the stock market crash of 1929, structural weaknesses in the economy, low consumer spending, high unemployment, and a lack of confidence in the banking system. Other contributing factors included overproduction of commodities, reliance on borrowing to finance investments, agricultural overproduction, and a decrease in international trade.",
-    "Classify the following into animals, plants, and minerals Oak tree, copper ore, elephant Oak tree: Plant Copper ore: Mineral Elephant: Animal"
+    "Classify the following into animals, plants, and minerals Oak tree, copper ore, elephant Oak tree: Plant Copper ore: Mineral Elephant: Animal",
+    "Artificial intelligence: Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals. Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos). The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience...",
+    "A.I. Artificial Intelligence: A.I. Artificial Intelligence (or simply A.I.) is a 2001 American science fiction drama film written and directed by Steven Spielberg. The screenplay by Spielberg is based on a screen story by Ian Watson adapting the 1969 short story \"Supertoys Last All Summer Long\" by Brian Aldiss. Set in a futuristic society, the film stars Haley Joel Osment as David, a childlike android uniquely programmed with the ability to love. Jude Law, Frances O'Connor, Brendan Gleeson and William Hurt star in supporting roles. Development of A.I. originally began after producer and director Stanley Kubrick acquired the rights to Aldiss's story in the early 1970s. Kubrick hired a series of writers, including Aldiss, Watson, Bob Shaw, and Sara Maitland, until the mid-1990s. The film languished in development hell for years, partly because Kubrick felt that computer-generated imagery was not advanced enough to create the David character, which he believed no child actor would convincingly portray. In 1995, Kubrick handed A.I. to Spielberg while the former's production company remained attached, but the film did not gain momentum until Kubrick died in 1999. Spielberg remained close to Watson's treatment for the...",
+    "Research Paper - The Artificial Scientist: Logicist, Emergentist, and Universalist Approaches to Artificial General Intelligence: We attempt to define what is necessary to construct an Artificial Scientist, explore and evaluate several approaches to artificial general intelligence (AGI) which may facilitate this, conclude that a unified or hybrid approach is necessary and explore two theories that satisfy this requirement to some degree.",
+    "Research Paper - Compression, The Fermi Paradox and Artificial Super-Intelligence: The following briefly discusses possible difficulties in communication with and control of an AGI (artificial general intelligence), building upon an explanation of The Fermi Paradox and preceding work on symbol emergence and artificial general intelligence. The latter suggests that to infer what someone means, an agent constructs a rationale for the observed behaviour of others. Communication then requires two agents labour under similar compulsions and have similar experiences (construct similar solutions to similar tasks). Any non-human intelligence may construct solutions such that any rationale for their behaviour (and thus the meaning of their signals) is outside the scope of what a human is inclined to notice or comprehend. Further, the more compressed a signal, the closer it will appear to random noise. Another intelligence may possess the ability to compress information to the extent that, to us, their signals would appear indistinguishable from noise (an explanation for The Fermi Paradox). To facilitate predictive accuracy an AGI would tend to more compressed representations of the world, making any rationale for their behaviour more difficult to comprehend for the same reason. Communication with and control of an AGI may subsequently necessitate not only human-like compulsions and experiences, but imposed cognitive impairment.",
+    "Research Paper - Creative Problem Solving in Artificially Intelligent Agents: A Survey and Framework: Creative Problem Solving (CPS) is a sub-area within Artificial Intelligence (AI) that focuses on methods for solving off-nominal, or anomalous problems in autonomous systems. Despite many advancements in planning and learning, resolving novel problems or adapting existing knowledge to a new context, especially in cases where the environment may change in unpredictable ways post deployment, remains a limiting factor in the safe and useful integration of intelligent systems. The emergence of increasingly autonomous systems dictates the necessity for AI agents to deal with environmental uncertainty through creativity. To stimulate further research in CPS, we present a definition and a framework of CPS, which we adopt to categorize existing AI methods in this field. Our framework consists of four main components of a CPS problem, namely, 1) problem formulation, 2) knowledge representation, 3) method of knowledge manipulation, and 4) method of evaluation. We conclude our survey with open research questions, and suggested directions for the future.",
+    "Q: What is the difference between supervised learning and unsupervised learning? Details: In terms of artificial intelligence and machine learning, what is the difference between supervised and unsupervised learning? Can you provide a basic, easy explanation with an example?",
+    "Q: Language Books/Tutorials for popular languages Details: It wasn't that long ago that I was a beginning coder, trying to find good books/tutorials on languages I wanted to learn. Even still, there are times I need to pick up a language relatively quickly for a new project I am working on. The point of this post is to document some of the best tutorials and books for these languages. I will start the list with the best I can find, but hope you guys out t",
+    "Q: What is the best way to solve an Objective-C namespace collision? Details: Objective-C has no namespaces; it's much like C, everything is within one global namespace. Common practice is to prefix classes with initials, e.g. if you are working at IBM, you could prefix them with &quot;IBM&quot;; if you work for Microsoft, you could use &quot;MS&quot;; and so on. Sometimes the initials refer to the project, e.g. Adium prefixes classes with &quot;AI&quot; (as there is no com",
+    "GitHub Repo AMAI-GmbH/AI-Expert-Roadmap (JavaScript): Roadmap to becoming an Artificial Intelligence Expert in 2022",
+    "GitHub Repo owainlewis/awesome-artificial-intelligence (Python): A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.",
+    "GitHub Repo tangyudi/Ai-Learn (General): 人工智能学习路线图，整理近200个实战案例与项目，免费提供配套教材，零基础入门，就业实战！包括：Python，数学，机器学习，数据分析，深度学习，计算机视觉，自然语言处理，PyTorch tensorflow machine-learning,deep-learning data-analysis data-mining mathematics data-science artificial-intelligence python tensorflow tensorflow2 caffe keras pytorch algorithm numpy pandas matplotlib seaborn nlp cv等热门领域",
+    "India: India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west, China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives. Modern humans arrived on the Indian subcontinent from Africa by 55,000 years ago. Settled life emerged in the western margins of the Indus river basin 9,000 years ago, evolving into the Indus Valley Civilisation of the third millennium BCE. By 1200 BCE, an archaic form of Sanskrit, an Indo-European language, diffused into India from the northwest, its earliest hymns containing elements of what would become Hinduism. The pre-existing Dravidian and other languages were gradually superseded in India's northern plains. Across the central stretch of these plains, rapid urbanisation took place, and after 500 BCE a caste-based, hereditary form of social stratification began to solidify as Hinduism took fuller shape. During this period, Buddhism and...",
+    "Indian National Developmental Inclusive Alliance: The Indian National Developmental Inclusive Alliance (INDIA) is a big tent multi-party political alliance of several political parties in India led by the country's largest opposition party, the Indian National Congress. The alliance is against the ideology and governance of the ruling National Democratic Alliance (NDA) government led by the Bharatiya Janata Party (BJP). == Etymology == The Indian National Developmental Inclusive Alliance, commonly known by its backronym I.N.D.I.A. is an opposition front announced by the leaders of 28 parties to contest the 2024 Lok Sabha elections. The name was proposed during a meeting in Bengaluru and was unanimously adopted by the 28 participating parties. While some sources attribute the suggestion of the name to Rahul Gandhi, the leader face of the Indian National Congress (INC), others mention that it was suggested by Mamata Banerjee, the Trinamool Congress (TMC) supremo and the then chief minister of West Bengal. == History == On September 25, 2022, Indian National Lok Dal (INLD) supremo Om Prakash Chautala hosted a rally in Fatehabad on the occasion of former Deputy Prime Minister Devi Lal's birth anniversary. During this rally, the ideas of...",
+    "Research Paper - Analysis of various climate change parameters in India using machine learning: Climate change in India is one of the most alarming problems faced by our community. Due to adverse and sudden changes in climate in past few years, mankind is at threat. Various impacts of climate change include extreme heat, changing rainfall patterns, droughts, groundwater, glacier melt, sea-level rise, and many more. Machine Learning can be used to analyze and predict the graph of change using previous data and thus design a model which in the future can furthermore be used to catalyze impactful work of climate change and take steps in the direction to help India fight against the upcoming climate changes. In this paper, we have analyzed 17 climate change parameters about India. We have applied linear regression, exponential regression, and polynomial regression to the parameters and evaluated the results. Using the designed model, we will predict these parameters for the years 2025,2030, 2035. These predicted values will thus help our community to prevent and take actions against the adverse and hazardous effects on mankind. We have designed and created this model which provides accurate results regarding all 17 parameters. The predicted values will therefore help India to be well equipped against climate change. This data when made available to the people of India will help create awareness among them and will help us save our country from the haphazard effects of climate change.",
+    "Research Paper - ICT in Universities of the Western Himalayan Region of India II: A Comparative SWOT Analysis: This study presents a comparative SWOT analysis to comprehend the pattern of development of ICT within six universities of western Himalayan region of India. With the objective of achieving quality and excellence in higher education system in the region, this study provides a basis to decision makers to exploit opportunities and minimize the external threats. The SWOT analysis of different universities, placed under three categories, has been undertaken within the four-tier framework used earlier by the authors. Guided by the initiatives of National Mission on Education through ICT (NMEICT) for SWOT analysis, findings of this paper reveal, relative consistency of these three categories of universities, with the earlier study. A few suggestions, as opportunities, with an emphasis on problem solving orientation in higher education, have been made to strengthen the leadership of universities in the field of ICT.",
+    "Research Paper - Ideas of Physical Forces and Differential Calculus in Ancient India: We have studied the context and development of the ideas of physical forces and differential calculus in ancient India by studying relevant literature related to both astrology and astronomy since pre-Greek periods. The concept of Naisargika Bala (natural force) discussed in Hora texts from India is defined to be proportional to planetary size and inversely related to planetary distance. This idea developed several centuries prior to Isaac Newton resembles fundamental physical forces in nature especially gravity. We show that the studies on retrograde motion and Chesta Bala of planets like Mars in the context of astrology lead to development of differential calculus and planetary dynamics in ancient India. The idea of instantaneous velocity was first developed during the 1st millennium BC and Indians could solve first order differential equations as early as 6th cent AD. Indian contributions to astrophysics and calculus during European dark ages can be considered as a land mark in the pre-renaissance history of physical sciences. Key words: physical forces, differential calculus, history of science, planetary dynamics, ancient India",
+    "Q: What are CN, OU, DC in an LDAP search? Details: I have a search query in LDAP like this. What exactly does this query mean? (\"CN=Dev-India,OU=Distribution Groups,DC=gp,DC=gl,DC=google,DC=com\");",
+    "Q: ssl_error_rx_record_too_long and Apache SSL Details: I've got a customer trying to access one of my sites, and they keep getting this error &gt; ssl_error_rx_record_too_long They're getting this error on all browsers, all platforms. I can't reproduce the problem at all. My server and myself are located in the USA, the customer is located in India. I googled on the problem, and the main source seems to be that the SSL port is speaking in HTTP. I chec",
+    "Q: How do I add more members to my ENUM-type column in MySQL? Details: The MySQL reference manual does not provide a clearcut example on how to do this. I have an ENUM-type column of country names that I need to add more countries to. What is the correct MySQL syntax to achieve this? Here's my attempt: ALTER TABLE carmake CHANGE country country ENUM('Sweden','Malaysia'); The error I get is: ERROR 1265 (01000): Data truncated for column 'country' at row 1. The country",
+    "GitHub Repo covid19india/covid19india.github.io (JavaScript): Tracking the impact of COVID-19 in India",
+    "GitHub Repo nammayatri/nammayatri (Haskell): A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.",
+    "GitHub Repo aigrantsindia/aigrantsindia (General): The non profit fostering AI in India through credits, grants, resources",
+    "Computer security: Computer security (also cybersecurity, digital security, ethical hacking, or information technology (IT) security) is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide. The growing significance of computer security reflects the increasing dependence on computer systems, the Internet, and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT). As digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches. Estimates of global information security spending in 2026 range from US...",
+    "Cybersecurity and Infrastructure Security Agency: The Cybersecurity and Infrastructure Security Agency (CISA) is a component of the United States Department of Homeland Security (DHS) responsible for cybersecurity and information technology infrastructure protection. It oversees all levels of the federal government and coordinates with U.S. states to improve cybersecurity against private and nation-state hackers. The CISA is headquartered in Arlington, Virginia. The agency began in 2007 as the National Protection and Programs Directorate (NPPD). With the Cybersecurity and Infrastructure Security Agency Act of 2018, CISA's footprint expanded to include roles protecting the census, managing National Special Security Events, and the U.S. response to the COVID-19 pandemic. It has also been involved in overseeing 5G network security, securing elections, and strengthening the US grid against electromagnetic pulses (EMPs). The Office for Bombing Prevention leads the national counter-IED effort. == History == The National Protection and Programs Directorate (NPPD) was formed in 2007 as a component of the United States Department of Homeland Security. NPPD's goal was to advance the Department's national security mission by reducing and eliminating...",
+    "Research Paper - Space Cybersecurity Norms: This paper addresses: Evolution of the space systems environment, including space system proliferation and space systems as critical infrastructure Cyber threats to, and vulnerabilities of, space systems Alternative approaches to meeting these threats, and the significance of norms Approaches to the development and reinforcement of norms for the cybersecurity of space systems.",
+    "Research Paper - Coherence-driven inference for cybersecurity: Large language models (LLMs) can compile weighted graphs on natural language data to enable automatic coherence-driven inference (CDI) relevant to red and blue team operations in cybersecurity. This represents an early application of automatic CDI that holds near- to medium-term promise for decision-making in cybersecurity and eventually also for autonomous blue team operations.",
+    "Research Paper - Hephaestus: Toward a Cybersecurity AI Scientist: Cyber offense is moving to machine speed; cyber research itself is not. Existing AI scientist systems make end-to-end research automation increasingly plausible, but they target relatively stable scientific domains. We argue that AI-native cybersecurity is a different kind of scientific object. Its recurring units of study are security events and interaction traces, not static assets; its model and tool substrate is non-stationary, not steady-state; and credible evaluation depends on digital twins, cyber ranges, and auditable evidence rather than on a single benchmark score. We call this object the Cybersecurity AI Scientist. A practical realization is a modular, role-specialized multi-agent research system that coordinates problem framing, threat modeling, tool generation, controlled experimentation, evaluation, governance, and scientific reporting, and that anchors its concrete objectives in a four-zeros frame spanning risk, trust, incident, and energy dimensions. As a representative agenda we focus on AI-native defense, where steady-state perimeters give way to resilient agent legions and the classical category of terminal security is itself being deconstructed into agent security. This paper defines the object, separates it from any single organizational realization, and offers an architecture and an agenda on which later systems, benchmarks, and empirical programs can be built.",
+    "Q: Firebase session expiration Details: It looks like Firebase, when they moved from the v2 to v3.x SDKs (and now into v4), decided to remove the option for automatic session expiration in favor of the always-authenticated model. Firebase 3.x - Token / Session Expiration This is a nice feature to offer, but from a cybersecurity perspective, I see some problems as this is the only option for the Firebase SDKs with Firebase-generated toke",
+    "Q: Select Form Control returns [object Object] in Angular 7 Details: In my Angular 7 project, I have a reactive form with select and *ngFor blocks. ngFor values are filtered based selected value from the options and custom pipe takes care of filtering. Whenever I select a value from options, all I see is &quot;[object Object]&quot; output. I tried (ngModelChange)=fun() , change events. They did not work. Form : &lt;div class=&quot;container container-fluid&quot;&gt",
+    "Q: Bash reverse shell command cron job not working - I give up Details: I teach Cybersecurity at a university and am writing a lab on Netcat and reverse shells. I have created a cron job that runs a script that connects to my listener. That works fine. Problem is there is too much of a fingerprint with that and the script can be deleted. Part of the lab is on stealth operations (like putting a space in front of any command that is entered). I am trying to get this com",
+    "GitHub Repo sherlock-project/sherlock (Python): Hunt down social media accounts by username across social networks",
+    "GitHub Repo usestrix/strix (Python): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+    "GitHub Repo WerWolv/ImHex (C++): 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
+    "Research Paper - ArcadeDB in Python: An In-Process Multi-Model Database: Some Python workflows need transactional reads and writes over documents, traversals over a graph, and similarity search over vector embeddings. In practice these are split across separate systems (a document store, a graph engine, and a vector index), and the data is copied between them and kept consistent by application code. ArcadeDB is an open-source multi-model database engine, written in Java, that supports all three access patterns and can be embedded in a host process. We present arcadedb-embedded, a Python package that runs ArcadeDB inside the Python process via JPype, using a Java Runtime Environment bundled in the wheel. One pip install gives a database with documents, a property graph, and vector search, and needs no Java installation. Query results can be returned as Python lists, NumPy arrays, pandas DataFrames, or Arrow tables. We demonstrate a hybrid retrieval workflow that chains vector search, SQL filtering, and graph traversal over one dataset. We benchmark arcadedb-embedded against SQLite, DuckDB, LadybugDB, and Chroma, and report its costs.",
+    "Research Paper - ePython: An implementation of Python for the many-core Epiphany coprocessor: The Epiphany is a many-core, low power, low on-chip memory architecture and one can very cheaply gain access to a number of parallel cores which is beneficial for HPC education and prototyping. The very low power nature of these architectures also means that there is potential for their use in future HPC machines, however there is a high barrier to entry in programming them due to the associated complexities and immaturity of supporting tools. In this paper we present our work on ePython, a subset of Python for the Epiphany and similar many-core co-processors. Due to the limited on-chip memory per core we have developed a new Python interpreter and this, combined with additional support for parallelism, has meant that novices can take advantage of Python to very quickly write parallel codes on the Epiphany and explore concepts of HPC using a smaller scale parallel machine. The high level nature of Python opens up new possibilities on the Epiphany, we examine a computationally intensive Gauss-Seidel code from the programmability and performance perspective, discuss running Python hybrid on both the host CPU and Epiphany, and interoperability between a full Python interpreter on the CPU and ePython on the Epiphany. The result of this work is support for developing Python on the Epiphany, which can be applied to other similar architectures, that the community have already started to adopt and use to explore concepts of parallelism and HPC.",
+    "Research Paper - Social Network Analysis: From Graph Theory to Applications with Python: Social network analysis is the process of investigating social structures through the use of networks and graph theory. It combines a variety of techniques for analyzing the structure of social networks as well as theories that aim at explaining the underlying dynamics and patterns observed in these structures. It is an inherently interdisciplinary field which originally emerged from the fields of social psychology, statistics and graph theory. This talk will covers the theory of social network analysis, with a short introduction to graph theory and information spread. Then we will deep dive into Python code with NetworkX to get a better understanding of the network components, followed-up by constructing and implying social networks from real Pandas and textual datasets. Finally we will go over code examples of practical use-cases such as visualization with matplotlib, social-centrality analysis and influence maximization for information spread.",
+    "Q: What does the &quot;yield&quot; keyword do in Python? Details: What functionality does the yield keyword in Python provide? For example, I'm trying to understand this code 1 : def _get_child_candidates(self, distance, min_dist, max_dist): if self._leftchild and distance - max_dist &lt; self._median: yield self._leftchild if self._rightchild and distance + max_dist &gt;= self._median: yield self._rightchild And this is the caller: result, candidates = [], [sel",
+    "Q: What does if __name__ == &quot;__main__&quot;: do? Details: What does this do, and why should one include the if statement? if __name__ == &quot;__main__&quot;: print(&quot;Hello, World!&quot;) If you are trying to close a question where someone should be using this idiom and isn't, consider closing as a duplicate of Why is Python running my module when I import it, and how do I stop it? instead. For questions where someone simply hasn't called any functio",
+    "Q: Does Python have a ternary conditional operator? Details: Is there a ternary conditional operator in Python?",
+    "GitHub Repo morluto/rea (TypeScript): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:",
+    "GitHub Repo donnemartin/system-design-primer (Python): Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
+    "GitHub Repo vinta/awesome-python (Python): The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+    "Research Paper - Pulsar Science with the SKA Observatory: The large instantaneous sensitivity, a wide frequency coverage and flexible observation modes with large number of beams in the sky are the main features of the SKA observatory's two telescopes, the SKA-Low and the SKA-Mid, which are located on two different continents. Owing to these capabilities, the SKAO telescopes are going to be a game-changer for radio astronomy in general and pulsar astronomy in particular. The eleven articles in this special issue on pulsar science with the SKA Observatory describe its impact on different areas of pulsar science. In this lead article, a brief description of the two telescopes highlighting the relevant features for pulsar science is presented followed by an overview of each accompanying article, exploring the inter-relationship between different pulsar science use cases.",
+    "Research Paper - Large Synoptic Survey Telescope: Dark Energy Science Collaboration: This white paper describes the LSST Dark Energy Science Collaboration (DESC), whose goal is the study of dark energy and related topics in fundamental physics with data from the Large Synoptic Survey Telescope (LSST). It provides an overview of dark energy science and describes the current and anticipated state of the field. It makes the case for the DESC by laying out a robust analytical framework for dark energy science that has been defined by its members and the comprehensive three-year work plan they have developed for implementing that framework. The analysis working groups cover five key probes of dark energy: weak lensing, large scale structure, galaxy clusters, Type Ia supernovae, and strong lensing. The computing working groups span cosmological simulations, galaxy catalogs, photon simulations and a systematic software and computational framework for LSST dark energy data analysis. The technical working groups make the connection between dark energy science and the LSST system. The working groups have close linkages, especially through the use of the photon simulations to study the impact of instrument design and survey strategy on analysis methodology and cosmological parameter estimation. The white paper describes several high priority tasks identified by each of the 16 working groups. Over the next three years these tasks will help prepare for LSST analysis, make synergistic connections with ongoing cosmological surveys and provide the dark energy community with state of the art analysis tools. Members of the community are invited to join the LSST DESC, according to the membership policies described in the white paper. Applications to sign up for associate membership may be made by submitting the Web form at with a short statement of the work they wish to pursue that is relevant to the LSST DESC.",
+    "Research Paper - GREX-PLUS Science Book: GREX-PLUS (Galaxy Reionization EXplorer and PLanetary Universe Spectrometer) is a mission candidate for a JAXA's strategic L-class mission to be launched in the 2030s. Its primary sciences are two-fold: galaxy formation and evolution and planetary system formation and evolution. The GREX-PLUS spacecraft will carry a 1.2 m primary mirror aperture telescope cooled down to 50 K. The two science instruments will be onboard: a wide-field camera in the 2-8 $μ$m wavelength band and a high resolution spectrometer with a wavelength resolution of 30,000 in the 10-18 $μ$m band. The GREX-PLUS wide-field camera aims to detect the first generation of galaxies at redshift $z>15$. The GREX-PLUS high resolution spectrometer aims to identify the location of the water ``snow line'' in proto-planetary disks. Both instruments will provide unique data sets for a broad range of scientific topics including galaxy mass assembly, origin of supermassive blackholes, infrared background radiation, molecular spectroscopy in the interstellar medium, transit spectroscopy for exoplanet atmosphere, planetary atmosphere in the Solar system, and so on.",
+    "Q: What&#39;s the difference between an argument and a parameter? Details: When verbally talking about methods, I'm never sure whether to use the word argument or parameter or something else. Either way the other people know what I mean, but what's correct, and what's the history of the terms? I'm a C# programmer, but I also wonder whether people use different terms in different languages. For the record I'm self-taught without a background in Computer Science. (Please d",
+    "Q: What is a lambda (function)? Details: For a person without a computer science background, what is a lambda in the world of computer science?",
+    "Q: How to build a query string for a URL in C#? Details: A common task when calling web resources from a code is building a query string to including all the necessary parameters. While by all means no rocket science, there are some nifty details you need to take care of like, appending an &amp; if not the first parameter, encoding the parameters etc. The code to do it is very simple, but a bit tedious: StringBuilder SB = new StringBuilder(); if (NeedsT",
+    "GitHub Repo freeCodeCamp/freeCodeCamp (TypeScript): freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "GitHub Repo jwasham/coding-interview-university (General): A complete computer science study plan to become a software engineer.",
+    "GitHub Repo ossu/computer-science (HTML): 🎓 Path to a free self-taught education in Computer Science!"
   ],
   "instruction_pairs": [
     [
@@ -156,13 +207,233 @@
     [
       "Classify the following into animals, plants, and minerals Oak tree, copper ore, elephant",
       "Oak tree: Plant Copper ore: Mineral Elephant: Animal"
+    ],
+    [
+      "Explain Artificial intelligence.",
+      "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals."
+    ],
+    [
+      "Explain A.I. Artificial Intelligence.",
+      "A.I. Artificial Intelligence (or simply A.I.) is a 2001 American science fiction drama film written and directed by Steven Spielberg."
+    ],
+    [
+      "Summarize research on The Artificial Scientist: Logicist, Emergentist, and Universalist Approaches to Artificial General Intelligence",
+      "We attempt to define what is necessary to construct an Artificial Scientist, explore and evaluate several approaches to artificial general intelligence (AGI) which may facilitate this, conclude that a unified or hybrid approach is necessary and explore two theories that satisfy this requirement to some degree."
+    ],
+    [
+      "Summarize research on Compression, The Fermi Paradox and Artificial Super-Intelligence",
+      "The following briefly discusses possible difficulties in communication with and control of an AGI (artificial general intelligence), building upon an explanation of The Fermi Paradox and preceding work on symbol emergence and artificial general intelligence. The latter suggests that to infer what someone means, an agent constructs a rationale for the observed behaviour of others. Communication the"
+    ],
+    [
+      "Summarize research on Creative Problem Solving in Artificially Intelligent Agents: A Survey and Framework",
+      "Creative Problem Solving (CPS) is a sub-area within Artificial Intelligence (AI) that focuses on methods for solving off-nominal, or anomalous problems in autonomous systems. Despite many advancements in planning and learning, resolving novel problems or adapting existing knowledge to a new context, especially in cases where the environment may change in unpredictable ways post deployment, remains"
+    ],
+    [
+      "What is the difference between supervised learning and unsupervised learning?",
+      "In terms of artificial intelligence and machine learning, what is the difference between supervised and unsupervised learning? Can you provide a basic, easy explanation with an example?"
+    ],
+    [
+      "Language Books/Tutorials for popular languages",
+      "It wasn't that long ago that I was a beginning coder, trying to find good books/tutorials on languages I wanted to learn. Even still, there are times I need to pick up a language relatively quickly for a new project I am working on. The point of this post is to document some of the best tutorials and books for these languages. I will start the list with the best I can find, but hope you guys out t"
+    ],
+    [
+      "What is the best way to solve an Objective-C namespace collision?",
+      "Objective-C has no namespaces; it's much like C, everything is within one global namespace. Common practice is to prefix classes with initials, e.g. if you are working at IBM, you could prefix them with &quot;IBM&quot;; if you work for Microsoft, you could use &quot;MS&quot;; and so on. Sometimes the initials refer to the project, e.g. Adium prefixes classes with &quot;AI&quot; (as there is no com"
+    ],
+    [
+      "What is AMAI-GmbH/AI-Expert-Roadmap?",
+      "AMAI-GmbH/AI-Expert-Roadmap is an open-source JavaScript project: Roadmap to becoming an Artificial Intelligence Expert in 2022"
+    ],
+    [
+      "What is owainlewis/awesome-artificial-intelligence?",
+      "owainlewis/awesome-artificial-intelligence is an open-source Python project: A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers."
+    ],
+    [
+      "What is tangyudi/Ai-Learn?",
+      "tangyudi/Ai-Learn is an open-source General project: 人工智能学习路线图，整理近200个实战案例与项目，免费提供配套教材，零基础入门，就业实战！包括：Python，数学，机器学习，数据分析，深度学习，计算机视觉，自然语言处理，PyTorch tensorflow machine-learning,deep-learning data-analysis data-mining mathematics data-science artificial-intelligence python tensorflow tensorflow2 caffe keras pytorch algorithm numpy pandas matplotlib seaborn nlp cv等热门领域"
+    ],
+    [
+      "Explain India.",
+      "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous."
+    ],
+    [
+      "Explain Indian National Developmental Inclusive Alliance.",
+      "The Indian National Developmental Inclusive Alliance (INDIA) is a big tent multi-party political alliance of several political parties in India led by the country's largest opposition party, the Indian National Congress. The alliance is against the ideology and governance of the ruling National Democratic Alliance (NDA) government led by the Bharatiya Janata Party (BJP)."
+    ],
+    [
+      "Summarize research on Analysis of various climate change parameters in India using machine learning",
+      "Climate change in India is one of the most alarming problems faced by our community. Due to adverse and sudden changes in climate in past few years, mankind is at threat. Various impacts of climate change include extreme heat, changing rainfall patterns, droughts, groundwater, glacier melt, sea-level rise, and many more. Machine Learning can be used to analyze and predict the graph of change using"
+    ],
+    [
+      "Summarize research on ICT in Universities of the Western Himalayan Region of India II: A Comparative SWOT Analysis",
+      "This study presents a comparative SWOT analysis to comprehend the pattern of development of ICT within six universities of western Himalayan region of India. With the objective of achieving quality and excellence in higher education system in the region, this study provides a basis to decision makers to exploit opportunities and minimize the external threats. The SWOT analysis of different univers"
+    ],
+    [
+      "Summarize research on Ideas of Physical Forces and Differential Calculus in Ancient India",
+      "We have studied the context and development of the ideas of physical forces and differential calculus in ancient India by studying relevant literature related to both astrology and astronomy since pre-Greek periods. The concept of Naisargika Bala (natural force) discussed in Hora texts from India is defined to be proportional to planetary size and inversely related to planetary distance. This idea"
+    ],
+    [
+      "What are CN, OU, DC in an LDAP search?",
+      "I have a search query in LDAP like this. What exactly does this query mean? (\"CN=Dev-India,OU=Distribution Groups,DC=gp,DC=gl,DC=google,DC=com\");"
+    ],
+    [
+      "ssl_error_rx_record_too_long and Apache SSL",
+      "I've got a customer trying to access one of my sites, and they keep getting this error &gt; ssl_error_rx_record_too_long They're getting this error on all browsers, all platforms. I can't reproduce the problem at all. My server and myself are located in the USA, the customer is located in India. I googled on the problem, and the main source seems to be that the SSL port is speaking in HTTP. I chec"
+    ],
+    [
+      "How do I add more members to my ENUM-type column in MySQL?",
+      "The MySQL reference manual does not provide a clearcut example on how to do this. I have an ENUM-type column of country names that I need to add more countries to. What is the correct MySQL syntax to achieve this? Here's my attempt: ALTER TABLE carmake CHANGE country country ENUM('Sweden','Malaysia'); The error I get is: ERROR 1265 (01000): Data truncated for column 'country' at row 1. The country"
+    ],
+    [
+      "What is covid19india/covid19india.github.io?",
+      "covid19india/covid19india.github.io is an open-source JavaScript project: Tracking the impact of COVID-19 in India"
+    ],
+    [
+      "What is nammayatri/nammayatri?",
+      "nammayatri/nammayatri is an open-source Haskell project: A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India."
+    ],
+    [
+      "What is aigrantsindia/aigrantsindia?",
+      "aigrantsindia/aigrantsindia is an open-source General project: The non profit fostering AI in India through credits, grants, resources"
+    ],
+    [
+      "Explain Computer security.",
+      "Computer security (also cybersecurity, digital security, ethical hacking, or information technology (IT) security) is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide."
+    ],
+    [
+      "Explain Cybersecurity and Infrastructure Security Agency.",
+      "The Cybersecurity and Infrastructure Security Agency (CISA) is a component of the United States Department of Homeland Security (DHS) responsible for cybersecurity and information technology infrastructure protection. It oversees all levels of the federal government and coordinates with U.S."
+    ],
+    [
+      "Summarize research on Space Cybersecurity Norms",
+      "This paper addresses: Evolution of the space systems environment, including space system proliferation and space systems as critical infrastructure Cyber threats to, and vulnerabilities of, space systems Alternative approaches to meeting these threats, and the significance of norms Approaches to the development and reinforcement of norms for the cybersecurity of space systems."
+    ],
+    [
+      "Summarize research on Coherence-driven inference for cybersecurity",
+      "Large language models (LLMs) can compile weighted graphs on natural language data to enable automatic coherence-driven inference (CDI) relevant to red and blue team operations in cybersecurity. This represents an early application of automatic CDI that holds near- to medium-term promise for decision-making in cybersecurity and eventually also for autonomous blue team operations."
+    ],
+    [
+      "Summarize research on Hephaestus: Toward a Cybersecurity AI Scientist",
+      "Cyber offense is moving to machine speed; cyber research itself is not. Existing AI scientist systems make end-to-end research automation increasingly plausible, but they target relatively stable scientific domains. We argue that AI-native cybersecurity is a different kind of scientific object. Its recurring units of study are security events and interaction traces, not static assets; its model an"
+    ],
+    [
+      "Firebase session expiration",
+      "It looks like Firebase, when they moved from the v2 to v3.x SDKs (and now into v4), decided to remove the option for automatic session expiration in favor of the always-authenticated model. Firebase 3.x - Token / Session Expiration This is a nice feature to offer, but from a cybersecurity perspective, I see some problems as this is the only option for the Firebase SDKs with Firebase-generated toke"
+    ],
+    [
+      "Select Form Control returns [object Object] in Angular 7",
+      "In my Angular 7 project, I have a reactive form with select and *ngFor blocks. ngFor values are filtered based selected value from the options and custom pipe takes care of filtering. Whenever I select a value from options, all I see is &quot;[object Object]&quot; output. I tried (ngModelChange)=fun() , change events. They did not work. Form : &lt;div class=&quot;container container-fluid&quot;&gt"
+    ],
+    [
+      "Bash reverse shell command cron job not working - I give up",
+      "I teach Cybersecurity at a university and am writing a lab on Netcat and reverse shells. I have created a cron job that runs a script that connects to my listener. That works fine. Problem is there is too much of a fingerprint with that and the script can be deleted. Part of the lab is on stealth operations (like putting a space in front of any command that is entered). I am trying to get this com"
+    ],
+    [
+      "What is sherlock-project/sherlock?",
+      "sherlock-project/sherlock is an open-source Python project: Hunt down social media accounts by username across social networks"
+    ],
+    [
+      "What is usestrix/strix?",
+      "usestrix/strix is an open-source Python project: Open-source AI penetration testing tool to find and fix your app’s vulnerabilities."
+    ],
+    [
+      "What is WerWolv/ImHex?",
+      "WerWolv/ImHex is an open-source C++ project: 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM."
+    ],
+    [
+      "Summarize research on ArcadeDB in Python: An In-Process Multi-Model Database",
+      "Some Python workflows need transactional reads and writes over documents, traversals over a graph, and similarity search over vector embeddings. In practice these are split across separate systems (a document store, a graph engine, and a vector index), and the data is copied between them and kept consistent by application code. ArcadeDB is an open-source multi-model database engine, written in Jav"
+    ],
+    [
+      "Summarize research on ePython: An implementation of Python for the many-core Epiphany coprocessor",
+      "The Epiphany is a many-core, low power, low on-chip memory architecture and one can very cheaply gain access to a number of parallel cores which is beneficial for HPC education and prototyping. The very low power nature of these architectures also means that there is potential for their use in future HPC machines, however there is a high barrier to entry in programming them due to the associated c"
+    ],
+    [
+      "Summarize research on Social Network Analysis: From Graph Theory to Applications with Python",
+      "Social network analysis is the process of investigating social structures through the use of networks and graph theory. It combines a variety of techniques for analyzing the structure of social networks as well as theories that aim at explaining the underlying dynamics and patterns observed in these structures. It is an inherently interdisciplinary field which originally emerged from the fields of"
+    ],
+    [
+      "What does the &quot;yield&quot; keyword do in Python?",
+      "What functionality does the yield keyword in Python provide? For example, I'm trying to understand this code 1 : def _get_child_candidates(self, distance, min_dist, max_dist): if self._leftchild and distance - max_dist &lt; self._median: yield self._leftchild if self._rightchild and distance + max_dist &gt;= self._median: yield self._rightchild And this is the caller: result, candidates = [], [sel"
+    ],
+    [
+      "What does if __name__ == &quot;__main__&quot;: do?",
+      "What does this do, and why should one include the if statement? if __name__ == &quot;__main__&quot;: print(&quot;Hello, World!&quot;) If you are trying to close a question where someone should be using this idiom and isn't, consider closing as a duplicate of Why is Python running my module when I import it, and how do I stop it? instead. For questions where someone simply hasn't called any functio"
+    ],
+    [
+      "Does Python have a ternary conditional operator?",
+      "Is there a ternary conditional operator in Python?"
+    ],
+    [
+      "What is morluto/rea?",
+      "morluto/rea is an open-source TypeScript project: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:"
+    ],
+    [
+      "What is donnemartin/system-design-primer?",
+      "donnemartin/system-design-primer is an open-source Python project: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards."
+    ],
+    [
+      "What is vinta/awesome-python?",
+      "vinta/awesome-python is an open-source Python project: The definitive list that answers \"I want to do X in Python, which tool should I use?\""
+    ],
+    [
+      "Summarize research on Pulsar Science with the SKA Observatory",
+      "The large instantaneous sensitivity, a wide frequency coverage and flexible observation modes with large number of beams in the sky are the main features of the SKA observatory's two telescopes, the SKA-Low and the SKA-Mid, which are located on two different continents. Owing to these capabilities, the SKAO telescopes are going to be a game-changer for radio astronomy in general and pulsar astrono"
+    ],
+    [
+      "Summarize research on Large Synoptic Survey Telescope: Dark Energy Science Collaboration",
+      "This white paper describes the LSST Dark Energy Science Collaboration (DESC), whose goal is the study of dark energy and related topics in fundamental physics with data from the Large Synoptic Survey Telescope (LSST). It provides an overview of dark energy science and describes the current and anticipated state of the field. It makes the case for the DESC by laying out a robust analytical framewor"
+    ],
+    [
+      "Summarize research on GREX-PLUS Science Book",
+      "GREX-PLUS (Galaxy Reionization EXplorer and PLanetary Universe Spectrometer) is a mission candidate for a JAXA's strategic L-class mission to be launched in the 2030s. Its primary sciences are two-fold: galaxy formation and evolution and planetary system formation and evolution. The GREX-PLUS spacecraft will carry a 1.2 m primary mirror aperture telescope cooled down to 50 K. The two science instr"
+    ],
+    [
+      "What&#39;s the difference between an argument and a parameter?",
+      "When verbally talking about methods, I'm never sure whether to use the word argument or parameter or something else. Either way the other people know what I mean, but what's correct, and what's the history of the terms? I'm a C# programmer, but I also wonder whether people use different terms in different languages. For the record I'm self-taught without a background in Computer Science. (Please d"
+    ],
+    [
+      "What is a lambda (function)?",
+      "For a person without a computer science background, what is a lambda in the world of computer science?"
+    ],
+    [
+      "How to build a query string for a URL in C#?",
+      "A common task when calling web resources from a code is building a query string to including all the necessary parameters. While by all means no rocket science, there are some nifty details you need to take care of like, appending an &amp; if not the first parameter, encoding the parameters etc. The code to do it is very simple, but a bit tedious: StringBuilder SB = new StringBuilder(); if (NeedsT"
+    ],
+    [
+      "What is freeCodeCamp/freeCodeCamp?",
+      "freeCodeCamp/freeCodeCamp is an open-source TypeScript project: freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+    ],
+    [
+      "What is jwasham/coding-interview-university?",
+      "jwasham/coding-interview-university is an open-source General project: A complete computer science study plan to become a software engineer."
+    ],
+    [
+      "What is ossu/computer-science?",
+      "ossu/computer-science is an open-source HTML project: 🎓 Path to a free self-taught education in Computer Science!"
     ]
   ],
   "sources_log": [
-    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Desktop Automation and File Management'.",
-    "arXiv: fetched 3 research abstracts for 'Desktop Automation and File Management'.",
-    "StackOverflow: fetched 3 tech discussions for 'Desktop Automation and File Management'.",
-    "GitHub: fetched 3 top open-source projects for 'Desktop Automation and File Management'.",
-    "Hugging Face: downloaded 15 rows from 'tatsu-lab/alpaca'."
+    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Artificial intelligence'.",
+    "arXiv: fetched 3 research abstracts for 'Artificial intelligence'.",
+    "StackOverflow: fetched 3 tech discussions for 'Artificial intelligence'.",
+    "GitHub: fetched 3 top open-source projects for 'Artificial intelligence'.",
+    "Hugging Face: downloaded 15 rows from 'tatsu-lab/alpaca'.",
+    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'India'.",
+    "arXiv: fetched 3 research abstracts for 'India'.",
+    "StackOverflow: fetched 3 tech discussions for 'India'.",
+    "GitHub: fetched 3 top open-source projects for 'India'.",
+    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Cybersecurity'.",
+    "arXiv: fetched 3 research abstracts for 'Cybersecurity'.",
+    "StackOverflow: fetched 3 tech discussions for 'Cybersecurity'.",
+    "GitHub: fetched 3 top open-source projects for 'Cybersecurity'.",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Monty+Python&format=json).",
+    "arXiv: fetched 3 research abstracts for 'Python'.",
+    "StackOverflow: fetched 3 tech discussions for 'Python'.",
+    "GitHub: fetched 3 top open-source projects for 'Python'.",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Science&srlimit=2&format=json).",
+    "arXiv: fetched 3 research abstracts for 'Science'.",
+    "StackOverflow: fetched 3 tech discussions for 'Science'.",
+    "GitHub: fetched 3 top open-source projects for 'Science'."
   ]
 }
