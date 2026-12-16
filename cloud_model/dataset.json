@@ -89,7 +89,9 @@
     "Q: How to build a query string for a URL in C#? Details: A common task when calling web resources from a code is building a query string to including all the necessary parameters. While by all means no rocket science, there are some nifty details you need to take care of like, appending an &amp; if not the first parameter, encoding the parameters etc. The code to do it is very simple, but a bit tedious: StringBuilder SB = new StringBuilder(); if (NeedsT",
     "GitHub Repo freeCodeCamp/freeCodeCamp (TypeScript): freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "GitHub Repo jwasham/coding-interview-university (General): A complete computer science study plan to become a software engineer.",
-    "GitHub Repo ossu/computer-science (HTML): 🎓 Path to a free self-taught education in Computer Science!"
+    "GitHub Repo ossu/computer-science (HTML): 🎓 Path to a free self-taught education in Computer Science!",
+    "Python (programming language): Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant indentation, an extensive (\"batteries-included\") standard library, and garbage collection. Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing. Guido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major revision and not completely backward-compatible with earlier versions. Beginning with Python 3.5, capabilities and keywords for typing were added to the language, allowing optional static typing. As of December 2026, the Python Software Foundation supports Python 3.15.3, 3.14.11; 3.13.18, 3.12.16 and 3.11.18 that all were \"expedited security releases\" in October 2026, following the project's annual release cycle and five-year support policy. Python 3.15 the latest stable release defaults to UTF-8, unlike previous versions. Earlier versions in the 3.x series have reached end-of-life and no longer receive security updates. Python is widely taught as an introductory programming language...",
+    "Monty Python: Monty Python, also known as the Pythons, were a British comedy troupe formed in 1969 consisting of Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones and Michael Palin. The group initially came to prominence in the UK for the sketch comedy television series Monty Python's Flying Circus, which aired on the BBC from 1969 to 1974. Their work then developed into a larger collection that included live shows, films, albums, books, and musicals; their influence on comedy has been compared to the Beatles' influence on music. Their sketch show has been called \"an important moment in the evolution of television comedy\". Monty Python's Flying Circus was loosely structured as a sketch show, but its innovative stream of consciousness approach and Gilliam's animation skills pushed the boundaries of what was acceptable in style and content. A self-contained comedy unit, the Pythons had creative control that allowed them to experiment with form and content, discarding rules of television comedy. They followed their television work by making the films Monty Python and the Holy Grail (1975), Life of Brian (1979), and The Meaning of Life (1983). Their influence on British comedy has been..."
   ],
   "instruction_pairs": [
     [
@@ -411,6 +413,14 @@
     [
       "What is ossu/computer-science?",
       "ossu/computer-science is an open-source HTML project: 🎓 Path to a free self-taught education in Computer Science!"
+    ],
+    [
+      "Explain Python (programming language).",
+      "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant indentation, an extensive (\"batteries-included\") standard library, and garbage collection. Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing."
+    ],
+    [
+      "Explain Monty Python.",
+      "Monty Python, also known as the Pythons, were a British comedy troupe formed in 1969 consisting of Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones and Michael Palin. The group initially came to prominence in the UK for the sketch comedy television series Monty Python's Flying Circus, which aired on the BBC from 1969 to 1974."
     ]
   ],
   "sources_log": [
@@ -427,11 +437,11 @@
     "arXiv: fetched 3 research abstracts for 'Cybersecurity'.",
     "StackOverflow: fetched 3 tech discussions for 'Cybersecurity'.",
     "GitHub: fetched 3 top open-source projects for 'Cybersecurity'.",
-    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Monty+Python&format=json).",
+    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Python'.",
     "arXiv: fetched 3 research abstracts for 'Python'.",
     "StackOverflow: fetched 3 tech discussions for 'Python'.",
     "GitHub: fetched 3 top open-source projects for 'Python'.",
-    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Science&srlimit=2&format=json).",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Science&format=json).",
     "arXiv: fetched 3 research abstracts for 'Science'.",
     "StackOverflow: fetched 3 tech discussions for 'Science'.",
     "GitHub: fetched 3 top open-source projects for 'Science'."
