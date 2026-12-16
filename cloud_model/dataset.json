@@ -437,11 +437,11 @@
     "arXiv: fetched 3 research abstracts for 'Cybersecurity'.",
     "StackOverflow: fetched 3 tech discussions for 'Cybersecurity'.",
     "GitHub: fetched 3 top open-source projects for 'Cybersecurity'.",
-    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Python'.",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Python+%28programming+language%29&format=json).",
     "arXiv: fetched 3 research abstracts for 'Python'.",
     "StackOverflow: fetched 3 tech discussions for 'Python'.",
     "GitHub: fetched 3 top open-source projects for 'Python'.",
-    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Science&format=json).",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Science&srlimit=2&format=json).",
     "arXiv: fetched 3 research abstracts for 'Science'.",
     "StackOverflow: fetched 3 tech discussions for 'Science'.",
     "GitHub: fetched 3 top open-source projects for 'Science'."

@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 3.4271,
-  "perplexity": 30.79,
+  "val_loss": 3.2718,
+  "perplexity": 26.36,
   "loss_drop_percent": 0.0,
-  "smartness_score": 38.3,
+  "smartness_score": 38.9,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "(/images/marketplace/reusew/reating"
+  "sample_neural_output": "For more information a teamew Garchmerverseworkpe of a desktop"
 }
