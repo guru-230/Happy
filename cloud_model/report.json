@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.9982,
-  "perplexity": 20.05,
+  "val_loss": 3.075,
+  "perplexity": 21.65,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.0,
+  "smartness_score": 39.7,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "There you to coreorials for stay to a positorycing and"
+  "sample_neural_output": "Cethare-repositories for an assigventsigns the rep"
 }
