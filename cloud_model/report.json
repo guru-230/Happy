@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 3.075,
-  "perplexity": 21.65,
+  "val_loss": 2.6282,
+  "perplexity": 13.85,
   "loss_drop_percent": 0.0,
-  "smartness_score": 39.7,
+  "smartness_score": 41.7,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Cethare-repositories for an assigventsigns the rep"
+  "sample_neural_output": "Crepository(IDENex ou can shull"
 }
