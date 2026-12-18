@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.4248,
-  "perplexity": 11.3,
+  "val_loss": 2.4944,
+  "perplexity": 12.11,
   "loss_drop_percent": 0.0,
-  "smartness_score": 42.7,
+  "smartness_score": 42.3,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Int with  data variables.product.prodnam"
+  "sample_neural_output": "I'ropechnisting subfilling with - Antegestud"
 }
