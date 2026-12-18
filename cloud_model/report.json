@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.5661,
-  "perplexity": 13.02,
+  "val_loss": 2.4496,
+  "perplexity": 11.58,
   "loss_drop_percent": 0.0,
-  "smartness_score": 41.9,
+  "smartness_score": 42.5,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "1 data variables.product.prodnam"
+  "sample_neural_output": "1 inOOporfree-pro-positories.md"
 }
