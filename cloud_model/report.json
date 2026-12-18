@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.6282,
-  "perplexity": 13.85,
+  "val_loss": 2.5661,
+  "perplexity": 13.02,
   "loss_drop_percent": 0.0,
-  "smartness_score": 41.7,
+  "smartness_score": 41.9,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Crepository(IDENex ou can shull"
+  "sample_neural_output": "1 data variables.product.prodnam"
 }
