@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.6665,
-  "perplexity": 14.39,
+  "val_loss": 2.8031,
+  "perplexity": 16.5,
   "loss_drop_percent": 0.0,
-  "smartness_score": 41.5,
+  "smartness_score": 40.8,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Ineter The   listing for your app on you can"
+  "sample_neural_output": "octicon\" (asics in  data variables.pro"
 }
