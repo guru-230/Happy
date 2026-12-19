@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.8141,
-  "perplexity": 16.68,
+  "val_loss": 2.9848,
+  "perplexity": 19.78,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.8,
+  "smartness_score": 40.1,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Score of repocial network frese contains to  data variables"
+  "sample_neural_output": "Sches. It logion-febject outhmental and yo"
 }
