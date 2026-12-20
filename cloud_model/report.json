@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.9355,
-  "perplexity": 18.83,
+  "val_loss": 2.9992,
+  "perplexity": 20.07,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.3,
+  "smartness_score": 40.0,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "La, ConDAPon spnuditate comments on howing the ec"
+  "sample_neural_output": "Scietails: Large centa Pross this requiregs a use-t of"
 }
