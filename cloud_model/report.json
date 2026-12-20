@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 3.1105,
-  "perplexity": 22.43,
+  "val_loss": 3.1658,
+  "perplexity": 23.71,
   "loss_drop_percent": 0.0,
-  "smartness_score": 39.5,
+  "smartness_score": 39.3,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "GreconitHub's for The.s event-for-ed to group"
+  "sample_neural_output": "GitHub's billi/marketplace/teg"
 }
