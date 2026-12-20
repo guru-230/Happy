@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 3.1658,
-  "perplexity": 23.71,
+  "val_loss": 2.9355,
+  "perplexity": 18.83,
   "loss_drop_percent": 0.0,
-  "smartness_score": 39.3,
+  "smartness_score": 40.3,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "GitHub's billi/marketplace/teg"
+  "sample_neural_output": "La, ConDAPon spnuditate comments on howing the ec"
 }
