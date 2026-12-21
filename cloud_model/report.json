@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.7528,
-  "perplexity": 15.69,
+  "val_loss": 2.0293,
+  "perplexity": 7.61,
   "loss_drop_percent": 0.0,
-  "smartness_score": 41.1,
+  "smartness_score": 44.8,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Five Argenteristry(/mans/tegithub-"
+  "sample_neural_output": "out sput centahort is an explanation of The NUMo"
 }
