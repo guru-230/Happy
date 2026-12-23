@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 1.8044,
-  "perplexity": 6.08,
+  "val_loss": 1.8622,
+  "perplexity": 6.44,
   "loss_drop_percent": 0.0,
-  "smartness_score": 46.2,
+  "smartness_score": 45.9,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "owith thange. For more information, see \"U 1. For"
+  "sample_neural_output": "Edupert inristersri-tefinal, the 1. In thisC"
 }
