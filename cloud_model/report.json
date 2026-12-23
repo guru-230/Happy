@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.4213,
-  "perplexity": 11.26,
+  "val_loss": 2.3309,
+  "perplexity": 10.29,
   "loss_drop_percent": 0.0,
-  "smartness_score": 42.7,
+  "smartness_score": 43.1,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "ode Converansument-stery purchash unction a"
+  "sample_neural_output": "Arated development created-the-s to may bebilling an"
 }
