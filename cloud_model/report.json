@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.059,
-  "perplexity": 7.84,
+  "val_loss": 2.1555,
+  "perplexity": 8.63,
   "loss_drop_percent": 0.0,
-  "smartness_score": 44.7,
+  "smartness_score": 44.1,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Educt_reponstruct sically, Iate in Part SarchI:"
+  "sample_neural_output": "Educt_conitorate-anclewitharly lab on memth"
 }
