@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.1555,
-  "perplexity": 8.63,
+  "val_loss": 2.2028,
+  "perplexity": 9.05,
   "loss_drop_percent": 0.0,
-  "smartness_score": 44.1,
+  "smartness_score": 43.8,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Educt_conitorate-anclewitharly lab on memth"
+  "sample_neural_output": "Eduction existing bpips. Conn Himer shinary film"
 }
