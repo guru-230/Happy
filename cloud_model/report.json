@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.2028,
-  "perplexity": 9.05,
+  "val_loss": 2.3025,
+  "perplexity": 10.0,
   "loss_drop_percent": 0.0,
-  "smartness_score": 43.8,
+  "smartness_score": 43.3,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "Eduction existing bpips. Conn Himer shinary film"
+  "sample_neural_output": "Educt onCNLorials to Arro:  Details: I'pT"
 }
