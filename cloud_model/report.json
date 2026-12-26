@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.4586,
-  "perplexity": 11.69,
+  "val_loss": 2.4824,
+  "perplexity": 11.97,
   "loss_drop_percent": 0.0,
-  "smartness_score": 42.5,
+  "smartness_score": 42.4,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "CSL spe eque assignment repreleft in the usefter and"
+  "sample_neural_output": "was in fail  data reusables.cos from a cliel\"'"
 }
