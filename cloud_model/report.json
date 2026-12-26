@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.4824,
-  "perplexity": 11.97,
+  "val_loss": 2.4422,
+  "perplexity": 11.5,
   "loss_drop_percent": 0.0,
-  "smartness_score": 42.4,
+  "smartness_score": 42.6,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "was in fail  data reusables.cos from a cliel\"'"
+  "sample_neural_output": "out: Obility and anscripone-for-anyour-mark"
 }
