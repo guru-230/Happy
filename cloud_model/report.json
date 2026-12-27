@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.5896,
-  "perplexity": 13.32,
+  "val_loss": 2.6204,
+  "perplexity": 13.74,
   "loss_drop_percent": 0.0,
-  "smartness_score": 41.8,
+  "smartness_score": 41.7,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "oIs of 2022-333,16.5 to 1.8,\"riv"
+  "sample_neural_output": "oCS_mer/mor Evation for an appling groups(/"
 }
