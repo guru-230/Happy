@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.9437,
-  "perplexity": 18.99,
+  "val_loss": 2.8513,
+  "perplexity": 17.31,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.2,
+  "smartness_score": 40.6,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "on: The Membed answerseca (/assets/im"
+  "sample_neural_output": "on covitate share formle blog and COVCME_TS"
 }
