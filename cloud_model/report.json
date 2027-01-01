@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.8099,
-  "perplexity": 16.61,
+  "val_loss": 2.9089,
+  "perplexity": 18.34,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.8,
+  "smartness_score": 40.4,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "on development of the others to presentsentsents to version"
+  "sample_neural_output": "on Eleest concrea of parallelism and HPC. It a"
 }
