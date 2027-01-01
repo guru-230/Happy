@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.758,
-  "perplexity": 15.77,
+  "val_loss": 2.9146,
+  "perplexity": 18.44,
   "loss_drop_percent": 0.0,
-  "smartness_score": 41.1,
+  "smartness_score": 40.4,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "in data variables.product.prodname_cl"
+  "sample_neural_output": "in use of computany."
 }
