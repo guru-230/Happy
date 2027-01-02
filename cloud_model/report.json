@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.8745,
-  "perplexity": 17.72,
+  "val_loss": 2.3244,
+  "perplexity": 10.22,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.5,
+  "smartness_score": 43.2,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "on  Settings-M). I do it is of accessl"
+  "sample_neural_output": "With the an app automatically friner shility, IDE yo"
 }

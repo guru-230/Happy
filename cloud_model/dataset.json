@@ -103,7 +103,8 @@
     "Q: What does the &quot;yield&quot; keyword do in Python? Details: What functionality does Python's yield keyword provide? For example, I'm trying to understand the following code 1 : def _get_child_candidates(self, distance, min_dist, max_dist): if self._leftchild and distance - max_dist &lt; self._median: yield self._leftchild if self._rightchild and distance + max_dist &gt;= self._median: yield self._rightchild Here is the caller: result, candidates = [], [sel",
     "Q: What does if __name__ == &quot;__main__&quot;: do? Details: What does the if statement do here, and why should one include it? if __name__ == &quot;__main__&quot;: print(&quot;Hello, World!&quot;) If you are trying to close a question where someone should be using this idiom and isn't, consider closing as a duplicate of Why is Python running my module when I import it, and how do I stop it? instead. For questions where someone simply hasn't called any func",
     "Q: What does if __name__ == &quot;__main__&quot;: do? Details: What does the if statement do here, and why should one include it? if __name__ == &quot;__main__&quot;: print(&quot;Hello, World!&quot;) Editor's note: If you are trying to close a question where someone should be using this idiom and isn't, consider closing as a duplicate of Why is Python running my module when I import it, and how do I stop it? instead. For questions where someone simply hasn't",
-    "Artificial general intelligence: Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that can match or exceed the cognitive versatility and proficiency of humans. Unlike artificial narrow intelligence (ANI), whose ability is confined to well‑defined tasks, an AGI system can generalise knowledge, transfer skills between domains, and solve novel problems without task‑specific reprogramming. Artificial superintelligence (ASI) refers to a higher level than AGI, with cognitive capabilities greatly exceeding those of any human. AGI is a common topic in science fiction and futures studies. Creating AGI is a stated goal of multiple companies. Many AI experts believe that AGI represents an existential risk and that mitigating the risk of human extinction posed by its development should be a global priority. Rapid progress in the 2020s has increased concern that AGI could be built before 2030, which may not leave enough time for society to prepare. == Terminology == AGI is also known as general AI, strong AI, full AI, human-level AI, human-level intelligent AI, or general intelligent action. The term \"artificial general intelligence\" was used in 1997 by Mark Gubrud in a discussion of the..."
+    "Artificial general intelligence: Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that can match or exceed the cognitive versatility and proficiency of humans. Unlike artificial narrow intelligence (ANI), whose ability is confined to well‑defined tasks, an AGI system can generalise knowledge, transfer skills between domains, and solve novel problems without task‑specific reprogramming. Artificial superintelligence (ASI) refers to a higher level than AGI, with cognitive capabilities greatly exceeding those of any human. AGI is a common topic in science fiction and futures studies. Creating AGI is a stated goal of multiple companies. Many AI experts believe that AGI represents an existential risk and that mitigating the risk of human extinction posed by its development should be a global priority. Rapid progress in the 2020s has increased concern that AGI could be built before 2030, which may not leave enough time for society to prepare. == Terminology == AGI is also known as general AI, strong AI, full AI, human-level AI, human-level intelligent AI, or general intelligent action. The term \"artificial general intelligence\" was used in 1997 by Mark Gubrud in a discussion of the...",
+    "GitHub Repo KeygraphHQ/shannon (TypeScript): Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
   ],
   "instruction_pairs": [
     [
@@ -453,6 +454,10 @@
     [
       "Explain History of artificial intelligence.",
       "The history of artificial intelligence (AI) began in antiquity, with myths, stories, and rumors of artificial beings endowed with intelligence by master craftsmen. The field of research that eventually evolved into what is widely described as artificial intelligence was founded at a workshop held on the campus of Dartmouth College in 1956."
+    ],
+    [
+      "What is KeygraphHQ/shannon?",
+      "KeygraphHQ/shannon is an open-source TypeScript project: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
     ]
   ],
   "sources_log": [
@@ -469,11 +474,11 @@
     "arXiv: fetched 3 research abstracts for 'Cybersecurity'.",
     "StackOverflow: fetched 3 tech discussions for 'Cybersecurity'.",
     "GitHub: fetched 3 top open-source projects for 'Cybersecurity'.",
-    "Wikipedia: fetched 2 articles + 2 Q&A pairs for 'Python'.",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Monty+Python&format=json).",
     "arXiv: fetched 3 research abstracts for 'Python'.",
     "StackOverflow: fetched 3 tech discussions for 'Python'.",
     "GitHub: fetched 3 top open-source projects for 'Python'.",
-    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=True&exchars=2500&titles=Science&format=json).",
+    "Wikipedia unavailable (429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Science&srlimit=2&format=json).",
     "arXiv: fetched 3 research abstracts for 'Science'.",
     "StackOverflow: fetched 3 tech discussions for 'Science'.",
     "GitHub: fetched 3 top open-source projects for 'Science'."
