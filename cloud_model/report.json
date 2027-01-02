@@ -1,11 +1,11 @@
 {
   "backend": "numpy (CPU)",
-  "val_loss": 2.9146,
-  "perplexity": 18.44,
+  "val_loss": 2.8745,
+  "perplexity": 17.72,
   "loss_drop_percent": 0.0,
-  "smartness_score": 40.4,
+  "smartness_score": 40.5,
   "grade": "Early Starting Phase (Train more steps)",
   "parameters": 204512,
   "vocab_size": 512,
-  "sample_neural_output": "in use of computany."
+  "sample_neural_output": "on  Settings-M). I do it is of accessl"
 }
